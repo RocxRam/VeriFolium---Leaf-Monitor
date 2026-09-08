@@ -4,7 +4,7 @@
 
 By combining **Edge AI** for instant client-side detection and **Large Language Models (Gemini)** for deep analysis, VeriFolium provides a robust, offline-capable yet highly intelligent diagnostic tool for agriculture.
 
-You can try it live at: https://verifolium-leaf-monitor-production.up.railway.app/
+You can try it live at: [https://verifolium-leaf-monitor-production.up.railway.app/](https://verifolium-leaf-monitor-production-1.up.railway.app/)
 
 ## 🚨 The Problem
 
